@@ -1,32 +1,141 @@
-<h1 align="center">Hi 👋, I'm Arpan Dhandar</h1>
-<h3 align="center">Curious mind. Analytical thinking. Relentless building.</h3>
+# Hi, I'm Arpan Dhandar
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=arpan-dhandar" alt="arpan-dhandar" /></a> </p>
+\<h3 align="center">Curious mind. Analytical thinking. Relentless building.\</h3>
 
-- Exploring AI-powered applications [ResumePilot](https://github.com/arpan-dhandar/ResumePilot)
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student;Exploring+Artificial+Intelligence+%26+ML;Full+Stack+Developer;Building+Intelligent+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=600\&lines=Computer+Engineering+Student;Exploring+Artificial+Intelligence+%26+ML;Full+Stack+Developer;Building+Intelligent+Applications)" alt="Typing SVG" />
+\</p>
 
-- 🌱 I’m currently learning **Artificial Intelligence, Machine Learning, Deep Learning**
+\<p align="center">
+&#x20; \<a href="[https://github.com/arpan-dhandar](https://github.com/arpan-dhandar)">
+&#x20;   \<img src="[https://komarev.com/ghpvc/?username=arpan-dhandar&label=Profile%20Views&color=58A6FF&style=flat](https://komarev.com/ghpvc/?username=arpan-dhandar\&label=Profile%20Views\&color=58A6FF\&style=flat)" />
+&#x20; \</a>
+&#x20; \<a href="[https://linkedin.com/in/arpan-dhandar](https://linkedin.com/in/arpan-dhandar)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat\&logo=linkedin)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:arpandhandar.work\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=flat\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
-- 👨‍💻 All of my projects are available at [https://github.com/arpan-dhandar](https://github.com/arpan-dhandar)
+---
 
-- ⚡ Fun fact [I have 47 unfinished ideas and counting.](I have 47 unfinished ideas and counting.)
+## About Me
 
-- 💬 Ask me about **Java, MERN Stack, DSA, Web Development, AI/ML**
+- Computer Engineering student passionate about technology and innovation.
+- Currently exploring **Artificial Intelligence, Machine Learning and Deep Learning**.
+- Experienced in building full-stack applications using the **MERN Stack**.
+- Interested in Data Structures, Algorithms and problem-solving.
+- Exploring AI-powered applications like **ResumePilot**.
+- Fun fact: I have 47 unfinished ideas and counting.
 
-- 📫 How to reach me **arpandhandar.work@gmail.com**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/arpan-dhandar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="arpan-dhandar" height="30" width="40" /></a>
-<a href="https://instagram.com/arpan_dhandar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="arpan_dhandar" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/arpan-dhandar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="arpan-dhandar" height="30" width="40" /></a>
-</p>
+## Tech Stack & Tools
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+**Programming Languages**
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=arpan-dhandar&show_icons=true&locale=en&layout=compact" alt="arpan-dhandar" /></p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,javascript,c,cpp](https://skillicons.dev/icons?i=python,java,javascript,c,cpp)" />
+\</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=arpan-dhandar&show_icons=true&locale=en" alt="arpan-dhandar" /></p>
+**AI / Machine Learning & Data Science**
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=arpan-dhandar&" alt="arpan-dhandar" /></p>
+`NumPy` · `Pandas` · `Scikit-learn` · `Seaborn` · `Data Visualization`
+
+**Web Development**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs,express,mongodb,mysql](https://skillicons.dev/icons?i=html,css,react,nodejs,express,mongodb,mysql)" />
+\</p>
+
+**Tools & Technologies**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,docker,figma](https://skillicons.dev/icons?i=git,github,vscode,postman,docker,figma)" />
+\</p>
+
+---
+
+## Featured Projects
+
+\<table>
+\<tr>
+\<td width="50%">
+\<h3 align="center">ResumePilot\</h3>
+\<p align="center">AI-powered resume analysis and interview preparation application.\</p>
+\<p align="center">
+\<a href="[https://github.com/arpan-dhandar/ResumePilot](https://github.com/arpan-dhandar/ResumePilot)">View Repository →\</a>
+\</p>
+\</td>
+\<td width="50%">
+\<h3 align="center">Vaultly\</h3>
+\<p align="center">Full-stack development project focused on building practical web applications.\</p>
+\<p align="center">
+\<a href="[https://github.com/arpan-dhandar/Vaultly](https://github.com/arpan-dhandar/Vaultly)">View Repository →\</a>
+\</p>
+\</td>
+\</tr>
+\</table>
+
+---
+
+## GitHub Analytics
+
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=arpan-dhandar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=arpan-dhandar\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=arpan-dhandar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=arpan-dhandar\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Farpan-dhandar&query=%24.public_repos&label=Public%20Repositories&logo=github&style=for-the-badge&color=58A6FF](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Farpan-dhandar\&query=%24.public_repos\&label=Public%20Repositories\&logo=github\&style=for-the-badge\&color=58A6FF)" />
+&#x20; \<img src="[https://img.shields.io/github/followers/arpan-dhandar?label=Followers&style=for-the-badge&logo=github&color=58A6FF](https://img.shields.io/github/followers/arpan-dhandar?label=Followers\&style=for-the-badge\&logo=github\&color=58A6FF)" />
+\</p>
+
+---
+
+## Contribution Streak
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=arpan-dhandar&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=arpan-dhandar\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## Contribution Activity
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=arpan-dhandar&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=arpan-dhandar\&theme=tokyo-night\&hide_border=true\&area=true)" />
+\</p>
+
+---
+
+## GitHub Achievements
+
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=arpan-dhandar&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1](https://github-profile-trophy.vercel.app/?username=arpan-dhandar\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=4\&row=1)" />
+\</p>
+
+---
+
+## Connect With Me
+
+\<p align="center">
+&#x20; \<a href="[https://linkedin.com/in/arpan-dhandar](https://linkedin.com/in/arpan-dhandar)">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="35" />
+&#x20; \</a>
+&#x20; \&nbsp;
+&#x20; \<a href="[https://instagram.com/arpan_dhandar](https://instagram.com/arpan_dhandar)">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=instagram](https://skillicons.dev/icons?i=instagram)" width="35" />
+&#x20; \</a>
+&#x20; \&nbsp;
+&#x20; \<a href="[https://github.com/arpan-dhandar](https://github.com/arpan-dhandar)">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="35" />
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<a href="mailto\:arpandhandar.work\@gmail.com">arpandhandar.work\@gmail.com\</a>
+\</p>
+
+\<p align="center">
+&#x20; \<i>"Stay curious. Keep building. Never stop learning."\</i>
+\</p>
