@@ -37,35 +37,50 @@
 **Programming Languages**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,c,cpp&theme=dark" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=python" title="Python" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=java" title="Java" alt="Java" />
+  <img src="https://skillicons.dev/icons?i=javascript" title="JavaScript" alt="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=c" title="C" alt="C" />
+  <img src="https://skillicons.dev/icons?i=cpp" title="C++" alt="C++" />
 </p>
 
 **AI / Machine Learning & Data Science**
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="48" height="48" title="NumPy" alt="NumPy" />
   &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="48" height="48" title="Pandas" alt="Pandas" />
   &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="48" height="48" alt="Scikit-learn" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="48" height="48" title="Scikit-learn" alt="Scikit-learn" />
   &nbsp;
-  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="48" height="48" alt="Seaborn" />
+  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="48" height="48" title="Seaborn" alt="Seaborn" />
   &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="48" height="48" alt="Matplotlib" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="48" height="48" title="Matplotlib" alt="Matplotlib" />
   &nbsp;
-  <img src="https://api.iconify.design/mdi/chart-box.svg?color=%2358A6FF" width="48" height="48" alt="Data Visualization" />
+  <img src="https://api.iconify.design/mdi/chart-box.svg?color=%2358A6FF" width="48" height="48" title="Data Visualization" alt="Data Visualization" />
 </p>
 
 **Web Development**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,mongodb,mysql&theme=dark" alt="Web Development" />
+  <img src="https://skillicons.dev/icons?i=html" title="HTML5" alt="HTML5" />
+  <img src="https://skillicons.dev/icons?i=css" title="CSS3" alt="CSS3" />
+  <img src="https://skillicons.dev/icons?i=react" title="React.js" alt="React.js" />
+  <img src="https://skillicons.dev/icons?i=nodejs" title="Node.js" alt="Node.js" />
+  <img src="https://skillicons.dev/icons?i=express" title="Express.js" alt="Express.js" />
+  <img src="https://skillicons.dev/icons?i=mongodb" title="MongoDB" alt="MongoDB" />
+  <img src="https://skillicons.dev/icons?i=mysql" title="MySQL" alt="MySQL" />
 </p>
 
 **Tools & Technologies**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,figma&theme=dark" alt="Development Tools" />
+  <img src="https://skillicons.dev/icons?i=git" title="Git" alt="Git" />
+  <img src="https://skillicons.dev/icons?i=github" title="GitHub" alt="GitHub" />
+  <img src="https://skillicons.dev/icons?i=vscode" title="Visual Studio Code" alt="VS Code" />
+  <img src="https://skillicons.dev/icons?i=postman" title="Postman" alt="Postman" />
+  <img src="https://skillicons.dev/icons?i=docker" title="Docker" alt="Docker" />
+  <img src="https://skillicons.dev/icons?i=figma" title="Figma" alt="Figma" />
 </p>
 
 ---
@@ -106,17 +121,17 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="https://github-stats-extended.vercel.app/api?username=arpan-dhandar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" width="100%" height="220" alt="GitHub Statistics" />
+      <img src="https://github-stats-extended.vercel.app/api?username=arpan-dhandar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" width="100%" height="200" alt="GitHub Statistics" />
     </td>
     <td width="50%" align="center">
-      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=arpan-dhandar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="100%" height="220" alt="Most Used Languages" />
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=arpan-dhandar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="100%" height="200" alt="Most Used Languages" />
     </td>
   </tr>
 </table>
 
 <p align="center">
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Farpan-dhandar&query=%24.public_repos&label=Public%20Repositories&logo=github&style=for-the-badge&color=58A6FF" alt="Public Repositories" />
-  <img src="https://img.shields.io/github/followers/arpan-dhandar?label=Followers&style=for-the-badge&logo=github&color=58A6FF" alt="Followers" />
+  <img src="https://img.shields.io/github/followers/arpan-dhandar?label=Followers&style=for-the-badge&logo=github&color=58A6FF" alt="GitHub Followers" />
 </p>
 
 ---
@@ -124,7 +139,7 @@
 ## Contribution Streak
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=arpan-dhandar&theme=tokyonight&hide_border=true" alt="Contribution Streak" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=arpan-dhandar&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
 
 ---
@@ -132,7 +147,7 @@
 ## Contribution Activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=arpan-dhandar&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution Activity" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=arpan-dhandar&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="GitHub Contribution Activity" />
 </p>
 
 ---
@@ -155,15 +170,15 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/arpan-dhandar">
-    <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="35" alt="LinkedIn" />
+    <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="35" title="LinkedIn" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
   <a href="https://instagram.com/arpan_dhandar">
-    <img src="https://skillicons.dev/icons?i=instagram&theme=dark" width="35" alt="Instagram" />
+    <img src="https://skillicons.dev/icons?i=instagram&theme=dark" width="35" title="Instagram" alt="Instagram" />
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/arpan-dhandar">
-    <img src="https://skillicons.dev/icons?i=github&theme=dark" width="35" alt="GitHub" />
+    <img src="https://skillicons.dev/icons?i=github&theme=dark" width="35" title="GitHub" alt="GitHub" />
   </a>
 </p>
 
