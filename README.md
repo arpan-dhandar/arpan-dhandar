@@ -27,7 +27,7 @@
 - Currently exploring **Artificial Intelligence, Machine Learning and Deep Learning**.
 - Experienced in building full-stack applications using the **MERN Stack**.
 - Interested in Data Structures, Algorithms and problem-solving.
-- Exploring AI-powered applications like **ResumePilot**.
+- Currently exploring AI-powered applications like **ResumePilot**.
 - Fun fact: I have 47 unfinished ideas and counting.
 
 ---
@@ -37,16 +37,17 @@
 **Programming Languages**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,c,cpp&theme=dark" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=python,java,javascript,c,cpp&theme=dark" alt="Python, Java, JavaScript, C and C++" />
 </p>
 
 **AI / Machine Learning & Data Science**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=numpy,pytorch,tensorflow&theme=dark" alt="AI and Machine Learning Tools" />
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark" alt="PyTorch and TensorFlow" />
 </p>
 
-<p>
+<p align="left">
+  <code>NumPy</code>
   <code>Pandas</code>
   <code>Scikit-learn</code>
   <code>Seaborn</code>
@@ -57,13 +58,13 @@
 **Web Development**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,mongodb,mysql&theme=dark" alt="Web Development Technologies" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,mongodb,mysql&theme=dark" alt="HTML, CSS, React, Node.js, Express, MongoDB and MySQL" />
 </p>
 
 **Tools & Technologies**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,figma&theme=dark" alt="Development Tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,figma&theme=dark" alt="Git, GitHub, VS Code, Postman, Docker and Figma" />
 </p>
 
 ---
@@ -75,7 +76,7 @@
     <td width="50%" valign="top">
       <h3 align="center">ResumePilot</h3>
       <p align="center">
-        An AI-powered application for resume analysis, job description matching and interview preparation.
+        An AI-powered application for resume analysis, job description matching, skill gap identification and interview preparation.
       </p>
       <p align="center">
         <a href="https://github.com/arpan-dhandar/ResumePilot">
@@ -86,7 +87,7 @@
     <td width="50%" valign="top">
       <h3 align="center">Vaultly</h3>
       <p align="center">
-        A full-stack development project showcasing practical web application development.
+        A full-stack development project showcasing practical application development.
       </p>
       <p align="center">
         <a href="https://github.com/arpan-dhandar/Vaultly">
@@ -102,8 +103,8 @@
 ## GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=arpan-dhandar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arpan-dhandar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=arpan-dhandar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Statistics" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=arpan-dhandar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
 </p>
 
 <p align="center">
@@ -116,7 +117,7 @@
 ## Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=arpan-dhandar&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=arpan-dhandar&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
 
 ---
@@ -124,7 +125,7 @@
 ## Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=arpan-dhandar&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=arpan-dhandar&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="GitHub Contribution Activity" />
 </p>
 
 ---
@@ -132,7 +133,13 @@
 ## GitHub Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=arpan-dhandar&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5&row=1" alt="GitHub Trophies" />
+  <a href="https://github.com/arpan-dhandar?tab=achievements">
+    <img src="https://img.shields.io/badge/GitHub-View%20Achievements-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub Achievements" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Building, contributing and learning with every project.</i>
 </p>
 
 ---
